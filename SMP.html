@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Profil Saya</title>
+      <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+  />
+  <link rel="Icon" type="image/png"  href="https://madinatulquran.or.id/wp-content/uploads/2018/10/Logo-Mq-remake-600px2.png">
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+        background: #f4f4f4;
+        color: #333;
+      }
+      .container {
+        max-width: 900px;
+        margin: auto;
+        padding: 20px;
+      }
+      .back-btn {
+    position: absolute;
+    top: 20px;       /* jarak dari atas */
+    left: 20px;      /* jarak dari kiri */
+    background: #336340;
+    color: #fff;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+   .back-btn:hover {
+    background: #fff;
+    color: #95F527;
+  }
+      header {
+        text-align: center;
+        padding: 30px 0;
+        background: #95F527;
+        color: white;
+      }
+      header img {
+        width: 120px;
+        height: 120px;
+        border-radius: 50%;
+        border: 3px solid #fff;
+      }
+      header h1 {
+        margin: 15px 0 5px;
+      }
+      header p {
+        margin: 0;
+        font-style: italic;
+      }
+      section {
+        margin: 20px 0;
+        padding: 20px;
+        background: white;
+        border-radius: 10px;
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+      }
+      section h2 {
+        margin-bottom: 10px;
+        color: #95F527;
+      }
+      ul {
+        list-style: none;
+        padding: 0;
+      }
+      ul li {
+        padding: 5px 0;
+      }
+      .social a {
+        margin: 0 10px;
+        text-decoration: none;
+        color: #007bff;
+        font-weight: bold;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <img
+        src="https://madinatulquran.or.id/wp-content/uploads/2018/10/Logo-Mq-remake-600px2.png"
+        alt="Foto Profil"
+      />
+      <h1>Andhika Fariz Irwanto</h1>
+      <p>Web Developer | Network Engineer |</p>
+    </header>
+
+    <div class="container">
+      <section>
+        <h2>About Me</h2>
+        <p>
+          "Hello! I'm [Name], an alumnus of Madinatul Quran Middle School. I'm really excited to explore new worlds, learn cool things, and try out various exciting experiences."
+        </p>
+      </section>
+
+      <section>
+        <h2>“Journey & Experience at School”</h2>
+        <ul class="experience-list">
+          <li>Memorizing the 12 Juz of the Quran</li>
+          <li>Learning nahwu shorof</li>
+          <li>Deepen religious knowledge through previous books such as Islamic jurisprudence</li>
+        </ul>
+      </section>
+
+      <style>
+        .experience-list {
+          list-style-type: disc; /* titik hitam bulat */
+          padding-left: 20px; /* kasih jarak ke dalam biar rapi */
+        }
+      </style>
+
+      <section>
+    <h2>Kontak</h2>
+    <div class="social">
+      <!-- Email -->
+      <a href="mailto:andhikafariz16@gmail.com" target="_blank">
+        <i class="fas fa-envelope"></i>
+      </a>
+
+      <!-- LinkedIn -->
+      <a href="https://www.linkedin.com/in/andhikaprofil-4896b6294" target="_blank">
+        <i class="fab fa-linkedin"></i>
+      </a>
+
+      <!-- Instagram -->
+      <a href="https://www.instagram.com/farizirw" target="_blank">
+        <i class="fab fa-instagram"></i>
+      </a>
+    </div>
+  </section>
+  <section>
+   <button class="back-btn" onclick="history.back()">
+    ⬅ Back
+  </button>
+</section>
+</body>
+
+<style>
+  .social a {
+    margin: 0 10px;
+    font-size: 28px;      /* ukuran ikon */
+    color: #95F527;       /* warna default */
+    transition: 0.3s;
+  }
+  .social a:hover {
+    color: #336340;       /* warna saat hover */
+  }
+</style>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,73 @@
+body {
+    background-color: antiquewhite;
+}
+.bg-nav{
+    background-color: antiquewhite;
+}
+.navbar-nav .nav-link {
+    color: darkblue !important;
+    font-size: 16px;
+    font-weight: 600;
+    transition: all 0.4s;
+}
+.navbar-nav .nav-link:hover {
+    color:aqua !important;
+}
+.social-media .btn-social-media{
+    color: cadetblue;
+    background-color: aliceblue;
+    border-color: aliceblue;
+    width: 2rem;
+    height: 2rem;
+    padding: 1.2rem;
+    text-align: center;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 100%;
+    transition: all 0.4s;
+}
+.social-media .btn-social-media:hover {
+    color: darkblue;
+    background-color: aqua;
+    border-color: aqua;
+}
+.feature-icon-1{
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 5rem;
+    height: 5rem;
+    font-size: 3rem;
+    color: white;
+    border-radius: 100%;
+}
+form {
+    color: cadetblue;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.4s;
+}
+form:hover {
+    color: darkblue;
+    background-color: aqua;
+    border-color: aqua;
+}
+a{
+    transition: 0.3s;
+}
+a:hover{
+    color: brown;
+}
+p .btn-primary{
+    color: cornflowerblue;
+    background-color: aliceblue;
+    justify-content: center;
+    transition: 0.4s;
+}
+p .btn-primary:hover{
+    color: darkcyan;
+    background-color: cyan;
+    border-color: aquamarine;
+}
